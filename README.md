@@ -1,2 +1,0 @@
-# Exams
-Mid Computer Exam
